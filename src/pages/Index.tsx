@@ -98,7 +98,9 @@ const areas = [
 const depoimentos = [
   { nome: "Núcleo das Empresas Júniores de Londrina", cargo: "NEJLON", texto: "Atendimento excelente, tiveram muita paciência durante todo o processo de decisão final do produto." },
   { nome: "Núcleo das Empresas Júniores de Londrina", cargo: "NEJLON", texto: "Parabéns gente, arrasaram demais, tanto no atendimento, tanto na qualidade do produto, me senti segura durante todo processo, mesmo tendo aquele problema das argolas, vocês resolveram na hora, não sei como vocês tinham isso no evento, mas deu tudo certo, obrigada por tudo!" },
-  { nome: "Leonardo Monteiro da Silva", cargo: "Fundador, Arcseed", texto: "Ótimo atendimento." },
+  { nome: "DELTALIMA AERO ENGINES", cargo: "Consultoria em aviação civil", texto: "Nossa experiência com a Therion foi extremamente positiva. Ao longo de todo o projeto, o profissionalismo, o comprometimento e a competência da equipe foram fundamentais para que cada etapa fosse conduzida de forma organizada, eficiente e assertiva." },
+  { nome: "Themis EJ", cargo: "Empresa júnior de Direito", texto: "O atendimento foi feito de maneira muito atenciosa!" },
+  { nome: "Unect JR", cargo: "Empresa júnior de Engenharia da Computação", texto: "Sempre muito rápidos!" },
 ];
 
 const SHIMMER_PROPS = {
